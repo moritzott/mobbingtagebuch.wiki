@@ -1,7 +1,7 @@
 # Eingesetzte Werkzeuge
 
 - Angular 15 als Framework mit CSS
-- Google Material Icons
+- [Google Material Icons](https://www.npmjs.com/package/material-icons) => [verfügbare Icons](https://marella.me/material-icons/demo/)
 - Bulma CSS
 
 # Angular-Module
