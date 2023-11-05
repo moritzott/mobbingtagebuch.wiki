@@ -1,4 +1,4 @@
-# User Journeys
+# Allgemeine Infos
 
 * dienen zum Testen der grundlegenden Funktionalitäten der Anwendung
 * sie sind so genau wie möglich formuliert
